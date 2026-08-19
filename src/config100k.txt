@@ -1,0 +1,18 @@
+
+======= SEED =======
+seed : "jniuh72689udjx0ihnwugd81209ujd0shqaudgx621809ued9ujoaxuh27y18ujdoih0d0ihgttpo" /* type default for generate Marinho's Data*/
+
+======= ACTORS ======
+tables_names : ["factores","distributors","products","retails","suppliers"]
+number_of_elements_in_an_table : [3,2,3120,190,15]
+
+======= RELATIONS ========
+relations : [("factores","products"),("distributors","products"),("retails","products"),("suppliers","products")]
+number_of_parameters_in_a_relation : [1,1,1,1] /* 0 => Only (ID1,ID2) */
+names_of_relation_table : [("factores_product_demmand"),("distributors_product_demmand"),("retails_product_demmand"),("suppliers_product_demmand")] /* if number_of_parameters_in_a_relation[i] == 0, keep () here */
+number_of_elements_an_realation : [390,390,390,1950]
+standard_deviation_of_relation_value_generated : [35,128.32,38.75,95.3]
+average_of_relation_value_generated : [29,187,202,891]
+
+======= DATA ========
+decimal_places : 2

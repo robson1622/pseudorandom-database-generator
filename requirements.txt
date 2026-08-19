@@ -1,0 +1,6 @@
+# Nenhuma dependência externa é necessária: o script utiliza apenas
+# a biblioteca padrão do Python (random, csv, ast, os, re, sys).
+#
+# Este arquivo é mantido por completude, conforme o Guia de Utilização
+# do documento de contexto (passo 4), caso dependências opcionais
+# venham a ser adicionadas no futuro.

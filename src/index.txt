@@ -1,0 +1,9 @@
+products,1
+factores,2
+distributors,3
+retails,4
+suppliers,5
+factores_product_demmand,6
+distributors_product_demmand,7
+retails_product_demmand,8
+suppliers_product_demmand,9

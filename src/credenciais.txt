@@ -1,0 +1,19 @@
+/* credenciais_test.txt
+   Modelo do arquivo de credenciais usado por dataInsertDB.py.
+   Copie para "credenciais.txt" (ou outro nome, passado como primeiro
+   argumento do script) e preencha os valores para o seu ambiente.
+   Mesmo formato chave:valor de config.txt (ver kv_config_parser.py). */
+
+======= DATABASE ======
+/* "sqlite" | "mysql" | "postgres" */
+db_type : "mysql"
+
+/* sqlite  -> path of archive .db (relativo ao script ou absoluto)
+   mysql/postgres -> name of database */
+database : "teste"
+
+/* Mandatory only for db_type "mysql" or "postgres": */
+host : "127.0.0.1"
+port : 3306
+user : "root"
+password : "teste1234"
